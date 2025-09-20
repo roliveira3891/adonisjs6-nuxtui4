@@ -1,17 +1,21 @@
-@import "tailwindcss" source('../..');
+@import "tailwindcss" theme(static);
 @import "@nuxt/ui";
 
 @theme static {
-  --font-sans: 'Instrument Sans', sans-serif;
+  --font-sans: 'Public Sans', sans-serif;
 
-  --color-violet-50: #f0f6ff;
-  --color-violet-100: #e6e6ff;
-  --color-violet-200: #d2d2ff;
-  --color-violet-300: #b2b2ff;
-  --color-violet-400: #a09dff;
-  --color-violet-500: #5a45ff;
-  --color-violet-600: #4a38cc;
-  --color-violet-700: #3a2b99;
-  --color-violet-800: #2a1e66;
-  --color-violet-900: #1a1133;
+  --color-green-50: oklch(90.98% 0.04338 166.72);
+  --color-green-100: oklch(88.46% 0.05417 166.29);
+  --color-green-200: oklch(83.957% 0.07763 165.13);
+  --color-green-300: oklch(79.343% 0.09927 163.52);
+  --color-green-400: oklch(74.927% 0.11835 162.26);
+  --color-green-500: oklch(70.253% 0.13197 160.37);
+  --color-green-600: oklch(58.426% 0.10793 160.73);
+  --color-green-700: oklch(45.657% 0.08188 161.06);
+  --color-green-800: oklch(32.298% 0.05338 161.83);
+  --color-green-900: oklch(17.276% 0.02184 161.78);
+}
+
+.dark {
+  --ui-primary: var(--ui-color-primary-500);
 }
