@@ -79,7 +79,6 @@
       "vue-demi"
     ]
   },
-  "packageManager": "pnpm@10.16.1",
   "hotHook": {
     "boundaries": [
       "./app/controllers/**/*.ts",
